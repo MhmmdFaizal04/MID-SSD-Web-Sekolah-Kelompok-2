@@ -1,7 +1,7 @@
 -- =============================================================
 -- WEB SEKOLAH TERINTEGRASI - SEED DATA
 -- =============================================================
-
+-- INI DB 
 -- Roles
 INSERT INTO roles (name, display_name, description, permissions) VALUES
 ('admin',           'Administrator',      'Akses penuh ke seluruh sistem',
