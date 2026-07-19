@@ -51,7 +51,7 @@ git push origin branch/namamu
 
 ## A. Latar Belakang Masalah
 
-Banyak sekolah masih menggunakan sistem terpisah untuk mengelola jurnal mengajar, data siswa, bimbingan konseling, nilai, jadwal, dan laporan akademik. Kondisi ini menimbulkan masalah nyata:
+Banyak sekolah masih menggunakan sistem terpisah untuk mengelola jurnal mengajar, data siswa, bimbingan konseling, nilai, jadwal, dan laporan akademik. Kondisi ini menimbulkan masalah nyata yang sulit di pecahkan:
 
 - **Data ganda & tidak sinkron** — data siswa diinput ulang di tiap sistem yang berbeda
 - **Proses administrasi lambat** — tidak ada integrasi antar bagian sekolah
