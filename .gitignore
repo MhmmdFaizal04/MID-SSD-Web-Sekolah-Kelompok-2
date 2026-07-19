@@ -1,0 +1,42 @@
+# Skills & agent config (VS Code Copilot)
+.agents/
+skills-lock.json
+
+# Dokumen tugas (file lokal, bukan bagian kode)
+TUGAS MID.docx
+tugas_content.txt
+tugas_part2.txt
+tugas_part3.txt
+tugas_part4.txt
+
+# Node modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Logs
+backend/logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# Docker volumes (data lokal)
+postgres_data/
+redis_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
