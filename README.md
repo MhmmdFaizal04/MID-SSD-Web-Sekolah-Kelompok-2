@@ -711,7 +711,7 @@ MID-SCALABLE/
 
 ## T. Kesimpulan
 
-Proyek **Web Sekolah Terintegrasi** ini berhasil menerapkan konsep Scalable System Design dalam lingkungan nyata dengan:
+Proyek **Web Sekolah Terintegrasi** ini berhasil menerapkan konsep Scalable System Design dalam lingkungan nyata dengan dan lebih terstruktur dengan penyusunan yang tepat:
 
 1. **Arsitektur berlapis** — Nginx → Frontend → Backend → PostgreSQL + Redis, setiap layer dapat di-scale secara independen
 2. **9 modul terintegrasi** yang berbagi satu database PostgreSQL melalui foreign key yang terstruktur
