@@ -15,7 +15,7 @@
 | **Judul Proyek** | Web Sekolah Terintegrasi — Scalable System Design |
 | **Link GitHub** | https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2 |
 | **Link YouTube** | https://youtu.be/wjKzjXBnK_M |
-| **Link Laporan** | *(isi link dokumen laporan / Google Drive / PDF)* |
+| **Link Laporan** | https://drive.google.com/drive/folders/1n9BofohtgqbQt5RHwl7ODdUiFGUPON0K?usp=sharing |
 
 ### Anggota Kelompok
 
@@ -761,7 +761,7 @@ Sistem ini siap dikembangkan lebih lanjut dengan horizontal scaling (multiple ba
 |---|---|
 | **GitHub Repository** | https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2 |
 | **Video YouTube** | https://youtu.be/wjKzjXBnK_M |
-| **Dokumen Laporan** | *(isi link Google Drive / PDF laporan)* |
+| **Dokumen Laporan** | https://drive.google.com/drive/folders/1n9BofohtgqbQt5RHwl7ODdUiFGUPON0K?usp=sharing |
 
 ### Informasi Kelompok untuk Form Pengumpulan
 
@@ -779,7 +779,7 @@ Anggota:
 
 Link GitHub    : https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2
 Link YouTube   : https://youtu.be/wjKzjXBnK_M
-Link Laporan   : (isi)
+Link Laporan   : https://drive.google.com/drive/folders/1n9BofohtgqbQt5RHwl7ODdUiFGUPON0K?usp=sharing
 ```
 
 ---
