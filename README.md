@@ -22,7 +22,7 @@
 | No | NIM | Nama Lengkap | Peran |
 |---|---|---|---|
 | 1 | 105841104923 | WAHDINI NURAINI NASWA | System Analyst / Project Lead |
-| 2 | 105841107423 | MUHAMMAD FAIZAL | System Architect |
+| 2 | 105841104023 | MUHAMMAD FAIZAL | System Architect |
 | 3 | 105841104723 | RIFKI NUR FAHREZI AHMAD | Database Designer |
 | 4 | 105841107423 | ST NUR AZMI FAUZIAH | UI/UX & Documentation Designer |
 | 5 | 105841107323 | NUR ALAM NASYRAH | Security & Access Control Designer |
@@ -34,7 +34,7 @@
 | No | NIM | Nama | Peran | Tanggung Jawab | Branch |
 |---|---|---|---|---|---|
 | 1 | 105841104923 | **WAHDINI NURAINI NASWA** | System Analyst / Project Lead | Menyusun latar belakang, tujuan, analisis kebutuhan, alur sistem, dan use case | `branch/wahdini` |
-| 2 | 105841107423 | **MUHAMMAD FAIZAL** | System Architect | Menyusun arsitektur sistem, pembagian vCPU, load balancing, API integration, scaling strategy, monitoring, dan logging | `branch/faizal` |
+| 2 | 105841104023 | **MUHAMMAD FAIZAL** | System Architect | Menyusun arsitektur sistem, pembagian vCPU, load balancing, API integration, scaling strategy, monitoring, dan logging | `branch/faizal` |
 | 3 | 1058411047223 | **RIFKI NUR FAHREZI AHMAD** | Database Designer | Menyusun rancangan database, ERD, tabel, relasi, indeks, dan penjelasan konsistensi data | `branch/rifki` |
 | 4 | 105841107423 | **ST NUR AZMI FAUZIAH** | UI/UX & Documentation Designer | Membuat rancangan tampilan, diagram pendukung, dokumentasi akhir, dan menyusun laporan agar rapi | `branch/azmi` |
 | 5 | 105841107323 | **NUR ALAM NASYRAH** | Security & Access Control Designer | Merancang role pengguna, pembatasan akses data, audit log, autentikasi, dan mitigasi risiko keamanan | `branch/nasyrah` |
@@ -772,7 +772,7 @@ Judul Proyek   : Web Sekolah Terintegrasi — Scalable System Design
 
 Anggota:
   1. WAHDINI NURAINI NASWA     - 105841104923
-  2. MUHAMMAD FAIZAL           - 105841107423
+  2. MUHAMMAD FAIZAL           - 105841104023
   3. RIFKI NUR FAHREZI AHMAD   - 1058411047223
   4. ST NUR AZMI FAUZIAH       - 105841107423
   5. NUR ALAM NASYRAH          - 105841107323
