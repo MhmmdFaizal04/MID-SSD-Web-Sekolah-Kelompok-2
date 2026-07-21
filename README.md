@@ -5,47 +5,39 @@
 
 ---
 
+## Identitas Kelompok
+
+| | |
+|---|---|
+| **Nama Kelompok** | Kelompok 2 |
+| **Kelas** | 6B RPL |
+| **Mata Kuliah** | Scalable System Design |
+| **Judul Proyek** | Web Sekolah Terintegrasi — Scalable System Design |
+| **Link GitHub** | https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2 |
+| **Link YouTube** | https://youtu.be/wjKzjXBnK_M |
+| **Link Laporan** | *(isi link dokumen laporan / Google Drive / PDF)* |
+
+### Anggota Kelompok
+
+| No | NIM | Nama Lengkap | Peran |
+|---|---|---|---|
+| 1 | 105841104923 | WAHDINI NURAINI NASWA | System Analyst / Project Lead |
+| 2 | 105841107423 | MUHAMMAD FAIZAL | System Architect |
+| 3 | 105841104723 | RIFKI NUR FAHREZI AHMAD | Database Designer |
+| 4 | 105841107423 | ST NUR AZMI FAUZIAH | UI/UX & Documentation Designer |
+| 5 | 105841107323 | NUR ALAM NASYRAH | Security & Access Control Designer |
+
+---
+
 ## Anggota Tim & Pembagian Tugas
 
-| No | Nama | Peran | Tanggung Jawab | Branch |
-|---|---|---|---|---|
-| 1 | **WAHDINI NURAINI NASWA** | System Analyst / Project Lead | Menyusun latar belakang, tujuan, analisis kebutuhan, alur sistem, dan use case | `branch/wahdini` |
-| 2 | **MUHAMMAD FAIZAL** | System Architect | Menyusun arsitektur sistem, pembagian vCPU, load balancing, API integration, scaling strategy, monitoring, dan logging | `branch/faizal` |
-| 3 | **RIFKI NUR FAHREZI AHMAD** | Database Designer | Menyusun rancangan database, ERD, tabel, relasi, indeks, dan penjelasan konsistensi data | `branch/rifki` |
-| 4 | **ST NUR AZMI FAUZIAH** | UI/UX & Documentation Designer | Membuat rancangan tampilan, diagram pendukung, dokumentasi akhir, dan menyusun laporan agar rapi | `branch/azmi` |
-| 5 | **NUR ALAM NASYRAH** | Security & Access Control Designer | Merancang role pengguna, pembatasan akses data, audit log, autentikasi, dan mitigasi risiko keamanan | `branch/nasyrah` |
-
-### Panduan Kontribusi via Branch
-
-Setiap anggota berkontribusi dari branch masing-masing agar tercatat di GitHub contributor graph:
-
-```bash
-# 1. Clone repo (lakukan sekali, dari akun GitHub masing-masing)
-git clone https://github.com/[username]/MID-SCALABLE
-cd MID-SCALABLE
-
-# 2. Buat branch sesuai namamu
-git checkout -b branch/namamu
-
-# 3. Edit file yang menjadi tanggung jawabmu, lalu commit
-git add .
-git commit -m "feat: [bagianmu] - deskripsi perubahan"
-
-# 4. Push ke GitHub
-git push origin branch/namamu
-
-# 5. Buat Pull Request ke main di GitHub
-```
-
-**File tanggung jawab per anggota:**
-
-| Anggota | File / Folder yang Di-commit |
-|---|---|
-| WAHDINI | `README.md` (bagian A, B, H use case), dokumen analisis kebutuhan |
-| FAIZAL | `docker-compose.yml`, `nginx/`, `monitoring/`, `backend/server.js` |
-| RIFKI | `database/init.sql`, `database/seed.sql`, `screenshots/erd.png` |
-| AZMI | `frontend/src/`, `screenshots/` (semua gambar UI), README (bagian S, T) |
-| NASYRAH | `backend/middleware/auth.js`, `backend/middleware/rbac.js`, README (bagian G, L keamanan) |
+| No | NIM | Nama | Peran | Tanggung Jawab | Branch |
+|---|---|---|---|---|---|
+| 1 | 105841104923 | **WAHDINI NURAINI NASWA** | System Analyst / Project Lead | Menyusun latar belakang, tujuan, analisis kebutuhan, alur sistem, dan use case | `branch/wahdini` |
+| 2 | 105841107423 | **MUHAMMAD FAIZAL** | System Architect | Menyusun arsitektur sistem, pembagian vCPU, load balancing, API integration, scaling strategy, monitoring, dan logging | `branch/faizal` |
+| 3 | 1058411047223 | **RIFKI NUR FAHREZI AHMAD** | Database Designer | Menyusun rancangan database, ERD, tabel, relasi, indeks, dan penjelasan konsistensi data | `branch/rifki` |
+| 4 | 105841107423 | **ST NUR AZMI FAUZIAH** | UI/UX & Documentation Designer | Membuat rancangan tampilan, diagram pendukung, dokumentasi akhir, dan menyusun laporan agar rapi | `branch/azmi` |
+| 5 | 105841107323 | **NUR ALAM NASYRAH** | Security & Access Control Designer | Merancang role pengguna, pembatasan akses data, audit log, autentikasi, dan mitigasi risiko keamanan | `branch/nasyrah` |
 
 ---
 
@@ -532,6 +524,24 @@ Semua akun menggunakan password: **`Password123!`**
 
 > **Catatan**: Akun guru harus memiliki **jadwal** terlebih dahulu agar bisa mengisi jurnal. Buat jadwal via Admin → Akademik → Jadwal → Tambah Jadwal.
 
+### Kredensial Monitoring & Database (untuk Pengujian Dosen)
+
+| Sistem | URL | Username / Email | Password |
+|---|---|---|---|
+| **Grafana** (Dashboard Monitoring) | http://localhost:3001 | `admin` | `grafana_admin_2024` |
+| **pgAdmin** (Manajemen Database) | http://localhost:5050 | `admin@websekolah.id` | `pgadmin_2024` |
+| **Prometheus** (Metrics) | http://localhost:9090 | *(tanpa login)* | *(tanpa login)* |
+
+**Koneksi pgAdmin ke Database PostgreSQL** (setelah login pgAdmin, tambah server baru):
+
+| Field | Nilai |
+|---|---|
+| Host | `db` |
+| Port | `5432` |
+| Database | `websekolah` |
+| Username | `postgres` |
+| Password | `websekolah_secret_2024` |
+
 ---
 
 ## O. Import Data Siswa
@@ -714,7 +724,7 @@ MID-SCALABLE/
 Proyek **Web Sekolah Terintegrasi** ini berhasil menerapkan konsep Scalable System Design dalam lingkungan nyata dengan dan lebih terstruktur dengan penyusunan yang tepat:
 
 1. **Arsitektur berlapis** — Nginx → Frontend → Backend → PostgreSQL + Redis, setiap layer dapat di-scale secara independen
-2. **9 modul terintegrasi** yang berbagi satu database PostgreSQL melalui foreign key yang terstruktur
+2. **10 modul terintegrasi** yang berbagi satu database PostgreSQL melalui foreign key yang terstruktur
 3. **RBAC 8 role** yang membatasi akses data sesuai peran pengguna di sekolah, termasuk ownership check level baris (guru hanya edit jurnal/nilai miliknya)
 4. **Caching Redis** dengan TTL yang sesuai dan cache invalidation otomatis setelah mutasi
 5. **Monitoring real-time** dengan Prometheus (backend + nginx via exporter) dan Grafana dashboard
@@ -727,14 +737,50 @@ Sistem ini siap dikembangkan lebih lanjut dengan horizontal scaling (multiple ba
 
 ---
 
-## U. Link Proyek
+## U. Pengumpulan Tugas MID
+
+### Checklist Kelengkapan
+
+- [x] Sistem berjalan dengan `docker compose up -d --build`
+- [x] Minimal 3 use case terimplementasi (Jurnal, BK, Data Siswa)
+- [x] RBAC dengan minimal 3 role berbeda (8 role: admin, kepsek, wakurkulum, guru, guru_bk, wali_kelas, siswa, orang_tua)
+- [x] Minimal 1 vCPU per modul (6 vCPU logis via Docker resource limits)
+- [x] Load balancing (Nginx least_conn upstream)
+- [x] Database relasional (PostgreSQL 19 tabel + 3 views)
+- [x] Monitoring aktif (Prometheus + Grafana auto-provisioned)
+- [x] Screenshot sistem tersedia di folder `screenshots/`
+- [x] ERD tersedia di `screenshots/erd.png`
+- [x] README lengkap dengan arsitektur, use case, dan penjelasan scalability
+- [ ] Video presentasi di-upload ke YouTube
+- [ ] Laporan akhir selesai
+- [ ] Repository di-push ke GitHub (semua branch anggota)
+
+### Link Pengumpulan
 
 | Resource | Link |
 |---|---|
-| **GitHub Repository** | `https://github.com/[username]/MID-SCALABLE` |
-| **Video Demo YouTube** | `https://youtube.com/watch?v=[video-id]` |
+| **GitHub Repository** | https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2 |
+| **Video YouTube** | https://youtu.be/wjKzjXBnK_M |
+| **Dokumen Laporan** | *(isi link Google Drive / PDF laporan)* |
 
-> Ganti placeholder di atas dengan URL GitHub dan YouTube aktual setelah upload.
+### Informasi Kelompok untuk Form Pengumpulan
+
+```
+Nama Kelompok  : Kelompok 2
+Kelas          : 6B RPL
+Judul Proyek   : Web Sekolah Terintegrasi — Scalable System Design
+
+Anggota:
+  1. WAHDINI NURAINI NASWA     - 105841104923
+  2. MUHAMMAD FAIZAL           - 105841107423
+  3. RIFKI NUR FAHREZI AHMAD   - 1058411047223
+  4. ST NUR AZMI FAUZIAH       - 105841107423
+  5. NUR ALAM NASYRAH          - 105841107323
+
+Link GitHub    : https://github.com/MhmmdFaizal04/MID-SSD-Web-Sekolah-Kelompok-2
+Link YouTube   : https://youtu.be/wjKzjXBnK_M
+Link Laporan   : (isi)
+```
 
 ---
 

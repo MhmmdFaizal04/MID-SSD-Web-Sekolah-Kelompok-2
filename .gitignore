@@ -1,6 +1,29 @@
-# Skills & agent config (VS Code Copilot)
+# Skills & agent config (VS Code Copilot / Claude)
 .agents/
+.claude/
 skills-lock.json
+
+# Presentasi & converter
+*.pptx
+*.ppt
+presentation.html
+html_to_pptx.py
+generate_laporan.py
+NARASI_PRESENTASI.txt
+temp_slide_imgs/
+
+# Dokumen word sementara (lock files)
+~$*.docx
+~$*.doc
+
+# Python & pip
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+.Python
+pip-log.txt
 
 # Dokumen tugas (file lokal, bukan bagian kode)
 TUGAS MID.docx
